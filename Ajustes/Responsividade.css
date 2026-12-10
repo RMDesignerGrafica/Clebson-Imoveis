@@ -209,10 +209,28 @@
 
   .footer {
     grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    text-align: center;
   }
 
   .footer-brand {
     grid-column: 1 / -1;
+  }
+
+  .footer-brand img {
+    margin-inline: auto;
+  }
+
+  .footer-brand p {
+    margin-inline: auto;
+  }
+
+  .footer-links {
+    align-items: center;
+  }
+
+  .footer-social > div {
+    justify-content: center;
   }
 }
 
@@ -372,10 +390,6 @@
     grid-template-columns: 1fr;
     gap: 38px;
     padding: 58px 24px;
-  }
-
-  .footer-brand {
-    grid-column: auto;
   }
 
   .credits {
